@@ -13,8 +13,8 @@ const projetos = [
         imagemMobile: 'img/projetos/teko/teko-card.webp',
         alt: 'Tekinho, o mascote verde da Teko Lixeira, com ondas de sinal acima da cabeça',
         codigo: 'https://github.com/Marcoliveira12/teko-lixeira',
-        //a Teko Lixeira não tem site
-        site: '',
+        //o site da Teko Lixeira é o painel publicado no Cloudflare Pages
+        site: 'https://teko-lixeira.pages.dev/',
         pagina: 'projetos/teko-lixeira.html'
     },
     {
