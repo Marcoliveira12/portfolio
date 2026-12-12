@@ -53,7 +53,8 @@ const gruposTecnologias = [
         itens: [
             { nome: 'HTML', arquivo: 'img/icones/tec-html.svg' },
             { nome: 'CSS', arquivo: 'img/icones/tec-css.svg' },
-            { nome: 'JavaScript', arquivo: 'img/icones/tec-javascript.svg' }
+            { nome: 'JavaScript', arquivo: 'img/icones/tec-javascript.svg' },
+            { nome: 'React', arquivo: 'img/icones/tec-react.svg' }
         ]
     },
     {
